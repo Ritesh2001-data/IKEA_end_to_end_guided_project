@@ -7,6 +7,11 @@ An end-to-end data analytics guided project covering **SQL data validation and t
 ---
 
 ## Project Overview
+### Business Overview
+![Business Overview](Business_overview.png)
+
+### RFM Analysis
+![RFM Analysis](rfm_analysis.png)
 
 This project transforms raw online retail transaction records into segmented customer insights through a three-stage pipeline:
 1. **SQL (`mansig_end_to_end_data_analytics_IKEA.sql`)**: Audits data quality, safely parses date and price types, and tags records by fiscal/period sheet (`2009-2010` vs. `2010-2011`).
